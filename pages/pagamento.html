@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagamento | NEX-FILM</title>
+  <link rel="icon" href="../img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="../css/checkout.css">
+</head>
+<body>
+
+  <header class="header header--checkout">
+    <div class="container">
+      <a href="../index.html" class="logo"><img src="../img/logo.png" alt="NEX-FILM"></a>
+    </div>
+  </header>
+
+  <main class="checkout">
+    <div class="container">
+      <div class="steps" aria-label="Etapas da compra"><span class="steps__item is-done"></span><span class="steps__line"></span><span class="steps__item is-done"></span><span class="steps__line"></span><span class="steps__item is-done"></span><span class="steps__line"></span><span class="steps__item is-current"></span><span class="steps__line"></span><span class="steps__item is-todo"></span></div>
+      <div class="checkout__body">
+        <section class="checkout__main">
+          <label class="pay-option"><input type="radio" name="pagamento"><span class="pay-option__icon"></span>Cartão de Débito</label>
+          <label class="pay-option"><input type="radio" name="pagamento"><span class="pay-option__icon pay-option__icon--credit"></span>Cartão de Crédito</label>
+          <label class="pay-option"><input type="radio" name="pagamento"><span class="pay-option__icon pay-option__icon--pix"></span>Pix</label>
+          <label class="pay-option"><input type="radio" name="pagamento"><span class="pay-option__icon pay-option__icon--coupon"></span>Cupom de Desconto</label>
+        </section>
+        <aside class="summary" aria-label="Resumo do pedido">
+          <p class="summary__title">RESUMO DO PEDIDO</p>
+          <div class="summary__movie">
+            <img class="summary__poster" src="../img/posters/poster-vingadores.jpg" alt="Vingadores: Doutor Destino">
+            <div>
+              <p class="summary__name">Vingadores: Doutor Destino</p>
+              <div class="summary__tags"><span class="is-gray">12</span><span>LASER</span><span>DUBLADO</span></div>
+              <p class="summary__place">Cinex Campo Limpo / Mooc<br>São Paulo</p>
+            </div>
+          </div>
+          <div class="summary__session"><span>Sala 1 - Laser</span><span>TER 15/12</span><span>18:30</span></div>
+          <ul class="summary__list" id="sum-list"></ul>
+          <div class="summary__totals">
+            <div class="summary__row"><span>Itens</span><span id="sum-qty">0</span></div>
+            <div class="summary__row"><span>Total taxa</span><span id="sum-fee">R$ 0,00</span></div>
+            <div class="summary__row summary__row--total"><span>TOTAL</span><span id="sum-total">R$ 0,00</span></div>
+          </div>
+        </aside>
+      </div>
+      <div class="checkout__actions">
+        <a href="combos.html" class="btn-outline">Voltar</a>
+        <a href="finalizado.html" class="btn-primary">Finalizar</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="../js/checkout.js"></script>
+</body>
+</html>

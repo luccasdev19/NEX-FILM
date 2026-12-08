@@ -1,0 +1,6 @@
+.footer { background: #010710; margin-top: 24px; padding: 24px 0; border-top: 1px solid var(--line); }
+.footer .container { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; font-size: 9px; color: var(--text-muted); }
+.footer li { margin-bottom: 6px; }
+.footer a:hover { color: #fff; }
+.footer__social { display: flex; gap: 8px; }
+.footer__social span { width: 14px; height: 14px; border-radius: 50%; background: #fff; display: block; }

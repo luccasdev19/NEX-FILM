@@ -1,0 +1,57 @@
+/* Calculo do total usando apenas CSS (sem JavaScript).
+   Cada item da pagina tem 6 radios (0 a 5). O :has() le qual esta marcado,
+   o calc() soma quantidade x preco (em centavos) e o counter() mostra o resultado. */
+
+@property --items { syntax: "<integer>"; inherits: true; initial-value: 0; }
+@property --total { syntax: "<integer>"; inherits: true; initial-value: 0; }
+@property --reais { syntax: "<integer>"; inherits: true; initial-value: 0; }
+@property --cents { syntax: "<integer>"; inherits: true; initial-value: 0; }
+
+.checkout__body {
+  --n1: 0; --n2: 0; --n3: 0;          /* quantidades (mudam conforme o radio marcado) */
+  --p1: 0; --p2: 0; --p3: 0;          /* precos em centavos (definidos no style de cada pagina) */
+  --items: calc(var(--n1) + var(--n2) + var(--n3));
+  --total: calc(var(--n1) * var(--p1) + var(--n2) * var(--p2) + var(--n3) * var(--p3));
+  --reais: round(down, calc(var(--total) / 100), 1);
+  --cents: mod(var(--total), 100);
+}
+
+.checkout__body:has(#q1-1:checked) { --n1: 1; }
+.checkout__body:has(#q1-2:checked) { --n1: 2; }
+.checkout__body:has(#q1-3:checked) { --n1: 3; }
+.checkout__body:has(#q1-4:checked) { --n1: 4; }
+.checkout__body:has(#q1-5:checked) { --n1: 5; }
+.checkout__body:has(#q2-1:checked) { --n2: 1; }
+.checkout__body:has(#q2-2:checked) { --n2: 2; }
+.checkout__body:has(#q2-3:checked) { --n2: 3; }
+.checkout__body:has(#q2-4:checked) { --n2: 4; }
+.checkout__body:has(#q2-5:checked) { --n2: 5; }
+.checkout__body:has(#q3-1:checked) { --n3: 1; }
+.checkout__body:has(#q3-2:checked) { --n3: 2; }
+.checkout__body:has(#q3-3:checked) { --n3: 3; }
+.checkout__body:has(#q3-4:checked) { --n3: 4; }
+.checkout__body:has(#q3-5:checked) { --n3: 5; }
+
+/* Exibicao no resumo do pedido */
+.sum-qty::after {
+  counter-set: it var(--items);
+  content: counter(it);
+}
+.sum-total::after {
+  counter-set: r var(--reais) c var(--cents);
+  content: "R$ " counter(r) "," counter(c, decimal-leading-zero);
+}
+
+/* Seletor de quantidade (radios 0 a 5) */
+.qty { display: flex; gap: 4px; }
+.qty input { position: absolute; opacity: 0; pointer-events: none; }
+.qty label {
+  width: 22px; height: 22px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: #0b0b0b; color: #fff; font-size: 10px; font-weight: 600;
+  cursor: pointer;
+}
+.qty label:hover { background: var(--purple-dark); }
+.qty input:checked + label { background: var(--purple); }
+.qty input:focus-visible + label { outline: 2px solid #fff; }
+.ticket .qty label { width: 28px; height: 28px; font-size: 12px; }

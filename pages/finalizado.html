@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compra Finalizada | NEX-FILM</title>
+  <link rel="icon" href="../img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="../css/checkout.css">
+</head>
+<body data-clear-cart>
+
+  <header class="header header--checkout">
+    <div class="container">
+      <a href="../index.html" class="logo"><img src="../img/logo.png" alt="NEX-FILM"></a>
+    </div>
+  </header>
+
+  <main class="checkout">
+    <div class="container">
+      <div class="steps" aria-label="Etapas da compra"><span class="steps__item is-done"></span><span class="steps__line"></span><span class="steps__item is-done"></span><span class="steps__line"></span><span class="steps__item is-done"></span><span class="steps__line"></span><span class="steps__item is-done"></span><span class="steps__line"></span><span class="steps__item is-current"></span></div>
+      <div class="modal-overlay">
+        <div class="modal" role="dialog" aria-labelledby="modal-title">
+          <p class="modal__msg" id="modal-title">Compra Finalizada <span class="modal__check"></span></p>
+          <a href="../index.html" class="btn-outline">Voltar</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="../js/checkout.js"></script>
+</body>
+</html>

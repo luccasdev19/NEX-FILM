@@ -1,0 +1,28 @@
+.header {
+  background: linear-gradient(90deg, #1a0a4a 0%, #2b1170 100%);
+  height: 92px;
+}
+.header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+.logo { display: flex; align-items: center; }
+.logo img { height: 72px; width: auto; }
+
+.nav ul { display: flex; gap: 32px; }
+.nav a { font-size: 12px; font-weight: 500; }
+.nav a:hover { color: var(--purple-light); }
+
+.header__actions { display: flex; align-items: center; gap: 12px; }
+.header__city {
+  background: rgba(255,255,255,.15);
+  padding: 6px 14px;
+  border-radius: 14px;
+  font-size: 11px;
+}
+
+/* Header simplificado do checkout */
+.header--checkout { background: var(--bg); height: 104px; }
+.header--checkout .logo img { height: 84px; }

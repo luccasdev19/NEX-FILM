@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Combos | NEX-FILM</title>
+  <link rel="icon" href="../img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="../css/checkout.css">
+</head>
+<body>
+
+  <header class="header header--checkout">
+    <div class="container">
+      <a href="../index.html" class="logo"><img src="../img/logo.png" alt="NEX-FILM"></a>
+    </div>
+  </header>
+
+  <main class="checkout">
+    <div class="container">
+      <div class="steps" aria-label="Etapas da compra"><span class="steps__item is-done"></span><span class="steps__line"></span><span class="steps__item is-done"></span><span class="steps__line"></span><span class="steps__item is-current"></span><span class="steps__line"></span><span class="steps__item is-todo"></span><span class="steps__line"></span><span class="steps__item is-todo"></span></div>
+      <div class="checkout__body">
+        <section class="checkout__main">
+          <h2 class="checkout__title">Quer uma Pipoca?Não perca esses combos exclusivos!</h2>
+          <div class="product-tabs"><a href="combos.html" class="is-active">Combos</a><a href="pipocas.html">Pipoca</a><a href="bebidas.html">Bebidas</a></div>
+          <div class="products">
+            <article class="product" data-item="combos-1" data-name="Pipoca Salgada Grande e Média com refri 900ml" data-price="35.0">
+              <div class="product__img"><img src="../img/produtos/combo-1.png" alt="Pipoca Salgada Grande e Média com refri 900ml"></div>
+              <div class="product__body">
+                <h3 class="product__name">Pipoca Salgada Grande e Média com refri 900ml</h3>
+                <p class="product__desc">Duas pipocas + Média</p>
+                <p class="product__price">R$ 35,00</p>
+                <div class="counter"><button type="button" class="counter__btn" data-action="dec" aria-label="Diminuir">&minus;</button><span class="counter__qty">0</span><button type="button" class="counter__btn" data-action="inc" aria-label="Aumentar">+</button></div>
+              </div>
+            </article>
+            <article class="product" data-item="combos-2" data-name="Pipoca Salgada Grande e Média com refri 900ml" data-price="56.5">
+              <div class="product__img"><img src="../img/produtos/combo-2.png" alt="Pipoca Salgada Grande e Média com refri 900ml"></div>
+              <div class="product__body">
+                <h3 class="product__name">Pipoca Salgada Grande e Média com refri 900ml</h3>
+                <p class="product__desc">Duas pipocas + Refri</p>
+                <p class="product__price">R$ 56,50</p>
+                <div class="counter"><button type="button" class="counter__btn" data-action="dec" aria-label="Diminuir">&minus;</button><span class="counter__qty">0</span><button type="button" class="counter__btn" data-action="inc" aria-label="Aumentar">+</button></div>
+              </div>
+            </article>
+            <article class="product" data-item="combos-3" data-name="Pipoca Salgada Grande e Média com refri 900ml" data-price="43.8">
+              <div class="product__img"><img src="../img/produtos/combo-3.png" alt="Pipoca Salgada Grande e Média com refri 900ml"></div>
+              <div class="product__body">
+                <h3 class="product__name">Pipoca Salgada Grande e Média com refri 900ml</h3>
+                <p class="product__desc">Duas pipocas + Média</p>
+                <p class="product__price">R$ 43,80</p>
+                <div class="counter"><button type="button" class="counter__btn" data-action="dec" aria-label="Diminuir">&minus;</button><span class="counter__qty">0</span><button type="button" class="counter__btn" data-action="inc" aria-label="Aumentar">+</button></div>
+              </div>
+            </article>
+          </div>
+        </section>
+        <aside class="summary" aria-label="Resumo do pedido">
+          <p class="summary__title">RESUMO DO PEDIDO</p>
+          <div class="summary__movie">
+            <img class="summary__poster" src="../img/posters/poster-vingadores.jpg" alt="Vingadores: Doutor Destino">
+            <div>
+              <p class="summary__name">Vingadores: Doutor Destino</p>
+              <div class="summary__tags"><span class="is-gray">12</span><span>LASER</span><span>DUBLADO</span></div>
+              <p class="summary__place">Cinex Campo Limpo / Mooc<br>São Paulo</p>
+            </div>
+          </div>
+          <div class="summary__session"><span>Sala 1 - Laser</span><span>TER 15/12</span><span>18:30</span></div>
+          <ul class="summary__list" id="sum-list"></ul>
+          <div class="summary__totals">
+            <div class="summary__row"><span>Itens</span><span id="sum-qty">0</span></div>
+            <div class="summary__row"><span>Total taxa</span><span id="sum-fee">R$ 0,00</span></div>
+            <div class="summary__row summary__row--total"><span>TOTAL</span><span id="sum-total">R$ 0,00</span></div>
+          </div>
+        </aside>
+      </div>
+      <div class="checkout__actions">
+        <a href="ingressos.html" class="btn-outline">Voltar</a>
+        <a href="pagamento.html" class="btn-primary">Ir ao Pagamento</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="../js/checkout.js"></script>
+</body>
+</html>

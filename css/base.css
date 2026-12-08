@@ -1,0 +1,51 @@
+:root {
+  --bg: #020b18;
+  --bg-card: #031a3a;
+  --bg-card-2: #052a5c;
+  --line: #1c3556;
+  --purple: #5b3fc4;
+  --purple-dark: #3b1f8f;
+  --purple-light: #8a6cf0;
+  --blue-tag: #a9cbff;
+  --text: #ffffff;
+  --text-muted: #8a9bb8;
+  --gray-btn: #4a4a4f;
+  --radius: 4px;
+  --container: 1200px;
+  --font: "Montserrat", "Segoe UI", Arial, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+img { max-width: 100%; display: block; }
+button { font-family: inherit; cursor: pointer; border: 0; background: none; color: inherit; }
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--purple);
+  color: var(--text);
+  transition: background .2s;
+}
+.btn:hover { background: var(--purple-light); }
